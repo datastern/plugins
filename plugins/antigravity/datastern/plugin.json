@@ -1,8 +1,10 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "datastern",
   "displayName": "DataStern Legal Intelligence",
   "description": "Official law in force from verified government sources (RIS Bundesrecht). Answers legal questions with exact paragraphs, citations, and official links.",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "logo": "assets/logo.png",
   "author": {
     "name": "DataStern",
     "url": "https://www.datastern.eu"
@@ -13,5 +15,7 @@
     "What is the statutory deadline for an appeal under Austrian administrative law?",
     "What are the formal requirements for a written contract under Austrian civil law?",
     "Find the current provisions for home office tax deductions in Austria"
-  ]
+  ],
+  "repository": "https://github.com/datastern/plugins",
+  "keywords": ["law", "legal", "statutes", "Austria", "citations"]
 }
