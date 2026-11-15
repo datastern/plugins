@@ -6,6 +6,7 @@ Plugins that connect AI assistants to [DataStern](https://www.datastern.eu): off
 | --- | --- | --- |
 | DataStern | Claude (claude.ai, Claude Desktop, Claude Code) | [plugins/claude/datastern](plugins/claude/datastern) |
 | DataStern | Antigravity | [plugins/antigravity/datastern](plugins/antigravity/datastern) |
+| DataStern | ChatGPT | [plugins/chatgpt/datastern](plugins/chatgpt/datastern) |
 
 ## Install in Claude Code
 
@@ -14,11 +15,15 @@ Plugins that connect AI assistants to [DataStern](https://www.datastern.eu): off
 /plugin install datastern@datastern
 ```
 
-On claude.ai and Claude Desktop, install DataStern from the plugin directory once it is listed there.
+On claude.ai and Claude Desktop, DataStern isn't in the plugin directory yet: add it as a custom connector, as the [guide](https://www.datastern.eu/connect/claude) shows.
 
 ## Install in Antigravity
 
-Add the folder [plugins/antigravity/datastern](plugins/antigravity/datastern) as a plugin in Antigravity. It connects to `https://www.datastern.eu/mcp` and asks you to sign in with your DataStern account.
+Add the folder [plugins/antigravity/datastern](plugins/antigravity/datastern) as a plugin in Antigravity. It connects to `https://www.datastern.eu/mcp` and asks you to sign in with your DataStern account. Without the plugin, add the server to Antigravity's MCP configuration, as the [guide](https://www.datastern.eu/connect/antigravity) shows.
+
+## Use in ChatGPT
+
+DataStern isn't in ChatGPT's plugin directory yet. Add it in ChatGPT as a custom MCP server with the address `https://www.datastern.eu/mcp` and sign in with your DataStern account, as the [guide](https://www.datastern.eu/connect/chatgpt) shows. The folder [plugins/chatgpt/datastern](plugins/chatgpt/datastern) is the package for the directory listing.
 
 Each plugin holds only instructions and the address of the DataStern server. It runs no code on your computer. See the plugin's README for what it sends and how to revoke access.
 

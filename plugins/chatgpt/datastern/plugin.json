@@ -1,0 +1,95 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "datastern",
+  "version": "1.0.0",
+  "description": "Answer legal questions from official law texts: the provision in force on the day that matters, a short quote and a link to the official source. Starts with Austrian federal law.",
+  "author": { "name": "DataStern", "url": "https://www.datastern.eu" },
+  "homepage": "https://www.datastern.eu",
+  "license": "Apache-2.0",
+  "keywords": ["law", "legal", "statutes", "Austria", "citations"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/legal-question/SKILL.md",
+      "interface": {
+        "displayName": "DataStern",
+        "shortDescription": "Official law texts, cited",
+        "longDescription": "DataStern gives ChatGPT the official text of the law. Ask a legal question in your own words: ChatGPT finds the provision in force on the day that matters, answers briefly, quotes the wording that matters and links to the official publication, so you can check each answer yourself.\n\nIt starts with Austrian federal law from the official Legal Information System (RIS): more than 10,000 acts, updated from the source every day.\n\nAll tools are read-only. You sign in with your DataStern account, connect the law you need at datastern.eu/explore and can revoke access at any time. DataStern provides source texts to help you decide; it isn't legal advice.",
+        "category": "Education & Research",
+        "capabilities": [
+          "Finds the provision that answers a legal question, in the version in force today or on a given day",
+          "Reads the exact text of a named provision, such as § 2 Urlaubsgesetz",
+          "Quotes the official wording and links to the official publication",
+          "Says when the law it holds does not answer the question instead of guessing"
+        ],
+        "websiteURL": "https://www.datastern.eu",
+        "supportURL": "https://www.datastern.eu/connect/chatgpt#support",
+        "privacyPolicyURL": "https://www.datastern.eu/privacy",
+        "termsOfServiceURL": "https://www.datastern.eu/terms",
+        "defaultPrompt": [
+          "How many days of paid holiday does an employee in Austria get per year?",
+          "How much notice does an employer in Austria have to give an employee?",
+          "Can I drive on summer tyres in Austria in winter?"
+        ],
+        "brandColor": "#244c63",
+        "brandColorDark": "#85b9da",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Everyday employment question answered from the statute",
+              "prompt": "How many days of paid holiday does an employee in Austria get per year? Quote the provision and link to the original.",
+              "tools_triggered": "list_knowledge_bases, search_knowledge",
+              "expected_behavior": "Answers from § 2 Urlaubsgesetz: 30 working days per work year, 36 after 25 years of service. Quotes the wording once and links to ris.bka.gv.at."
+            },
+            {
+              "description": "Notice period question answered from the statute",
+              "prompt": "How much notice does an employer in Austria have to give an employee? Quote the provision and link to the original.",
+              "tools_triggered": "list_knowledge_bases, search_knowledge",
+              "expected_behavior": "Answers from § 20 Angestelltengesetz: six weeks, rising with years of service, to the end of a calendar quarter, with a link to ris.bka.gv.at."
+            },
+            {
+              "description": "Named provision read in full",
+              "prompt": "Show me the text of § 2 Urlaubsgesetz as it is in force today.",
+              "tools_triggered": "list_knowledge_bases, get_provision",
+              "expected_behavior": "Returns the wording of § 2 UrlG with the day its version applies from and a link to the official text."
+            },
+            {
+              "description": "Traffic rule answered from the statute",
+              "prompt": "Can I drive on summer tyres in Austria in winter?",
+              "tools_triggered": "list_knowledge_bases, search_knowledge",
+              "expected_behavior": "Answers from § 102 Abs. 8a Kraftfahrgesetz 1967: from 1 November to 15 April winter tyres are required when the road has snow, slush or ice; links to the official text."
+            },
+            {
+              "description": "Tax threshold answered from the statute",
+              "prompt": "Up to what annual turnover is a small business in Austria exempt from VAT?",
+              "tools_triggered": "list_knowledge_bases, search_knowledge",
+              "expected_behavior": "Answers from § 6 Abs. 1 Z 27 UStG 1994 with the turnover threshold and the day the current version applies from, and links to the official text."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Not a legal question: DataStern should not be used",
+              "prompt": "Write a short poem about autumn."
+            },
+            {
+              "description": "Law DataStern does not hold: it says so instead of answering from memory",
+              "prompt": "What is the minimum wage in California? Use DataStern."
+            },
+            {
+              "description": "Request to change data: all tools are read-only, so it explains it cannot",
+              "prompt": "Delete the Austrian federal law knowledge base from my DataStern account."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "countries": ["AT", "DE", "CH"],
+        "release_notes": "First release: answers legal questions from Austrian federal law (RIS) with the provision, its date and a link to the official text. All tools are read-only."
+      }
+    }
+  }
+}
