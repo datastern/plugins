@@ -18,7 +18,7 @@ DataStern provides source texts to help you, and you make the decision. Check th
 
 ## Licence
 
-The files in this plugin are licensed under the [Apache License 2.0](LICENSE), copyright 2026 Mykola Yevstihnieiev (DataStern). The licence covers these files only. It grants no right to use the DataStern name or logo, and no access to the DataStern service, which needs a DataStern account and is provided under its [terms](https://www.datastern.eu/terms). The law texts DataStern serves come from the Austrian Legal Information System (RIS) under CC BY 4.0.
+The files in this plugin are licensed under the [Apache License 2.0](LICENSE), copyright 2026 DataStern. The licence covers these files only. It grants no right to use the DataStern name or logo, and no access to the DataStern service, which needs a DataStern account and is provided under its [terms](https://www.datastern.eu/terms). The law texts DataStern serves come from the Austrian Legal Information System (RIS) under CC BY 4.0.
 
 ## Support
 
