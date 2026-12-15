@@ -1,8 +1,8 @@
 {
   "name": "datastern",
   "displayName": "DataStern",
-  "version": "0.2.4",
-  "description": "Answer legal questions from official law texts: the wording in force on the day that matters, with a link to the original.",
+  "version": "0.3.0",
+  "description": "Answer legal questions from official law texts: Austrian federal and state law in force today, with a link to the original.",
   "author": {
     "name": "DataStern",
     "url": "https://www.datastern.eu"

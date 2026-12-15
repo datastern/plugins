@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "datastern",
-  "version": "1.0.0",
-  "description": "Answer legal questions from official law texts: the provision in force on the day that matters, a short quote and a link to the official source. Starts with Austrian federal law.",
+  "version": "1.1.0",
+  "description": "Answer legal questions from official law texts: the provision in force today, a short quote and a link to the official source. Holds Austrian federal law and the law of all nine Austrian states.",
   "author": { "name": "DataStern", "url": "https://www.datastern.eu" },
   "homepage": "https://www.datastern.eu",
   "license": "Apache-2.0",
@@ -13,10 +13,10 @@
       "interface": {
         "displayName": "DataStern",
         "shortDescription": "Official law texts, cited",
-        "longDescription": "DataStern gives ChatGPT the official text of the law. Ask a legal question in your own words: ChatGPT finds the provision in force on the day that matters, answers briefly, quotes the wording that matters and links to the official publication, so you can check each answer yourself.\n\nIt starts with Austrian federal law from the official Legal Information System (RIS): more than 10,000 acts, updated from the source every day.\n\nAll tools are read-only. You sign in with your DataStern account, connect the law you need at datastern.eu/explore and can revoke access at any time. DataStern provides source texts to help you decide; it isn't legal advice.",
+        "longDescription": "DataStern gives ChatGPT the official text of the law. Ask a legal question in your own words: ChatGPT finds the provision in force, answers briefly, quotes the wording that matters and links to the official publication, so you can check each answer yourself.\n\nIt holds Austrian federal law and the state law of all nine Austrian states from the official Legal Information System (RIS), updated from the source every day.\n\nAll tools are read-only. You sign in with your DataStern account, connect the law you need at datastern.eu/explore and can revoke access at any time. DataStern provides source texts to help you decide; it isn't legal advice.",
         "category": "Education & Research",
         "capabilities": [
-          "Finds the provision that answers a legal question, in the version in force today or on a given day",
+          "Finds the provision that answers a legal question, in federal or state law, in the version in force today",
           "Reads the exact text of a named provision, such as § 2 Urlaubsgesetz",
           "Quotes the official wording and links to the official publication",
           "Says when the law it holds does not answer the question instead of guessing"
@@ -28,7 +28,7 @@
         "defaultPrompt": [
           "How many days of paid holiday does an employee in Austria get per year?",
           "How much notice does an employer in Austria have to give an employee?",
-          "Can I drive on summer tyres in Austria in winter?"
+          "Do I need a building permit for a garden shed in Lower Austria?"
         ],
         "brandColor": "#244c63",
         "brandColorDark": "#85b9da",
@@ -88,7 +88,7 @@
       },
       "publication": {
         "countries": ["AT", "DE", "CH"],
-        "release_notes": "First release: answers legal questions from Austrian federal law (RIS) with the provision, its date and a link to the official text. All tools are read-only."
+        "release_notes": "Adds the state law of all nine Austrian states next to federal law. Answers use the version in force today and point to the official archive for earlier dates. All tools are read-only."
       }
     }
   }

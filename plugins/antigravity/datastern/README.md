@@ -1,6 +1,6 @@
 # DataStern for Antigravity
 
-Understand a legal question with an Antigravity agent, using the official text. DataStern gives the agent the wording of a law in force on the day that matters and a link to the original, so you can check each answer yourself. It currently holds Austrian federal law (RIS Bundesrecht).
+Understand a legal question with an Antigravity agent, using the official text. DataStern gives the agent the wording of the law in force today and a link to the original, so you can check each answer yourself. It currently holds Austrian federal law and the state law of all nine Austrian states (Länder) from the official Legal Information System (RIS).
 
 ## Use it
 
@@ -9,7 +9,7 @@ Install the plugin, sign in with your DataStern account when the agent first con
 - "What is the statutory deadline for an appeal under Austrian administrative law?"
 - "How many days of paid holiday does an employee in Austria get per year?"
 
-The plugin has one skill, **legal-question**: it finds the provision in force on the right day and answers with the provision, its date and a link.
+The plugin has one skill, **legal-question**: it finds the provision in force, federal or state, and answers with the provision, its date and a link.
 
 You need a DataStern account. The plugin only reads: it can't change anything in your account or anywhere else.
 

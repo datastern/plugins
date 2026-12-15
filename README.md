@@ -2,7 +2,7 @@
 
 The law in force, inside the AI assistant you already use. Ask in your own words: your assistant finds the exact provision, quotes it from the official text and links to the official source. DataStern hands your assistant source texts, not legal opinions.
 
-DataStern is built for the law of the EU and its member states. Available today: **Austrian federal law**, from the Rechtsinformationssystem des Bundes (RIS). What is available is listed on [datastern.eu/explore](https://www.datastern.eu/explore).
+DataStern is built for the law of the EU and its member states. Available today: **Austrian federal law** and the **state law of all nine Austrian states**, from the Rechtsinformationssystem (RIS), in the version in force today. What is available is listed on [datastern.eu/explore](https://www.datastern.eu/explore).
 
 ## Connect
 
@@ -31,7 +31,7 @@ A plugin adds the server address and instructions for answering legal questions.
 /plugin install datastern@datastern
 ```
 
-On claude.ai and Claude Desktop, DataStern isn't in the plugin directory yet: add it as a custom connector, as the [guide](https://www.datastern.eu/connect/claude) shows.
+On claude.ai and Claude Desktop, find DataStern in the Claude directory, or follow the [guide](https://www.datastern.eu/connect/claude).
 
 ### ChatGPT
 

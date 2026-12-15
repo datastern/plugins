@@ -1,6 +1,6 @@
 # DataStern for Claude
 
-Understand a legal question with Claude, using the official text. DataStern gives Claude the wording of a law in force on the day that matters and a link to the original, so you can check each answer yourself.
+Understand a legal question with Claude, using the official text. DataStern gives Claude the wording of the law in force today and a link to the original, so you can check each answer yourself. It currently holds Austrian federal law and the state law of all nine Austrian states (Länder) from the official Legal Information System (RIS).
 
 ## Use it
 
@@ -8,8 +8,9 @@ Connect DataStern from the plugin's **Connectors** tab and sign in. Connect a kn
 
 - "How much notice does an employer have to give under Austrian law? Quote the provision and link to the original."
 - "How many days of paid holiday does an employee in Austria get per year?"
+- "Do I need a building permit for a garden shed in Lower Austria?"
 
-The plugin has one skill, **legal-question**: it finds the provision in force on the right day and answers briefly, with a short quote, the date and a link to the original.
+The plugin has one skill, **legal-question**: it finds the provision in force, federal or state, and answers briefly, with a short quote, the date and a link to the original.
 
 You need a DataStern account. The plugin only reads: it can't change anything in your account or anywhere else.
 

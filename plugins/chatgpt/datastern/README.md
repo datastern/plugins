@@ -1,12 +1,12 @@
 # DataStern for ChatGPT
 
-Understand a legal question with ChatGPT, using the official text. DataStern gives ChatGPT the wording of a law in force on the day that matters and a link to the original, so you can check each answer yourself. It currently holds Austrian federal law (RIS Bundesrecht).
+Understand a legal question with ChatGPT, using the official text. DataStern gives ChatGPT the wording of the law in force today and a link to the original, so you can check each answer yourself. It currently holds Austrian federal law and the state law of all nine Austrian states (Länder) from the official Legal Information System (RIS).
 
 ## Use it
 
 DataStern isn't in ChatGPT's plugin directory yet. Until it is, add it in ChatGPT as a custom MCP server with the address `https://www.datastern.eu/mcp`: open Plugins, choose Add, then Add custom MCP server, and sign in with your DataStern account when ChatGPT asks. The [step-by-step guide](https://www.datastern.eu/connect/chatgpt) shows each screen. Connect a knowledge base in [DataStern](https://www.datastern.eu/explore), then ask in your own words, for example "How many days of paid holiday does an employee in Austria get per year?" In a new chat, type @DataStern and pick it from the list, or ChatGPT may search the web instead.
 
-The plugin has one skill, **legal-question**: it finds the provision in force on the right day and answers with the provision, its date and a link. All DataStern tools only read; they can't change anything in your account or anywhere else.
+The plugin has one skill, **legal-question**: it finds the provision in force, federal or state, and answers with the provision, its date and a link. All DataStern tools only read; they can't change anything in your account or anywhere else.
 
 ## Data
 
