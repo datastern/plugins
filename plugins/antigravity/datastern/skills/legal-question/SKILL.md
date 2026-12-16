@@ -18,7 +18,7 @@ Answer from the texts DataStern returns, not from memory. Look in DataStern befo
 DataStern holds the version in force today, with the day it applies from. Earlier versions are not kept.
 
 - Work out from the question which day matters: when the contract was signed, the income earned, the event happened. Usually it is today.
-- If that day is in the past, pass it as `as_of` to `get_provision`, or as `filters.as_of` to `search_knowledge`. If the version in force today already applied on that day, the tool returns it. If not, `get_provision` refuses and `search_knowledge` leaves that provision out; tell the user that the wording on that day may have been different and can be checked in the official archive (for Austria, the RIS at https://www.ris.bka.gv.at).
+- If that day is in the past, pass it as `as_of` to `get_provision`, or as `filters.as_of` to `search_knowledge`. If the version in force today already applied on that day, the tool returns it. If not, `get_provision` refuses and `search_knowledge` leaves that provision out; tell the user that the wording on that day may have been different and can be checked in the official archive (for Austria, the RIS).
 - Never present today's wording as the law of an earlier day without saying so.
 
 ## 3. Handle a refusal

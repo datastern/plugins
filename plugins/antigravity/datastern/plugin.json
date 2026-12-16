@@ -3,7 +3,7 @@
   "name": "datastern",
   "displayName": "DataStern Legal Intelligence",
   "description": "Official law in force from verified government sources (RIS: Austrian federal law and the law of all nine states). Answers legal questions with exact paragraphs, citations, and official links.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "logo": "assets/logo.png",
   "author": {
     "name": "DataStern",

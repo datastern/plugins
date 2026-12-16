@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "datastern",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Answer legal questions from official law texts: the provision in force today, a short quote and a link to the official source. Holds Austrian federal law and the law of all nine Austrian states.",
   "author": { "name": "DataStern", "url": "https://www.datastern.eu" },
   "homepage": "https://www.datastern.eu",
