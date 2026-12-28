@@ -7,6 +7,8 @@ Answer from the texts DataStern returns, not from memory. Look in DataStern befo
 
 ## 1. Find the text
 
+If you can't find the DataStern tools, also after searching your tool list for them where tools load on demand, DataStern is installed but not connected yet. Don't answer as if you had checked the law. Tell the user once, in one or two lines: open the connectors or MCP servers list of the app, find DataStern and sign in with a DataStern account (in a terminal app, the `/mcp` command lists the servers). Then answer only if they want an answer without the official text, and say clearly that it is not checked against the source.
+
 1. Call `list_knowledge_bases` to see which knowledge bases the user has connected. Each has an address such as `owner/name`, which the other tools take as `kb`.
 2. Pick the knowledge base that covers the question. Many matters are state law in Austria, for example building, land use, hunting, fishing, youth protection, events or social assistance: use the base of that state, and the federal base as well when federal law also applies. If the answer depends on the state and the user hasn't said which, ask.
 3. If none is listed, or none covers the jurisdiction in question, say so. Tell the user they can connect one at https://www.datastern.eu/explore if it is available. Don't answer from memory instead.
